@@ -7,9 +7,10 @@
 		<artifactId>spring-boot-starter-parent</artifactId>
 		<version>3.2.2</version>
 		<relativePath/> <!-- lookup parent from repository -->
-
-
 	</parent>
+
+
+
 	<groupId>dev.rupankar</groupId>
 	<artifactId>demo</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
@@ -27,6 +28,7 @@
 		<developerConnection/>
 		<tag/>
 		<url/>
+
 	</scm>
 	<properties>
 		<java.version>17</java.version>
@@ -44,8 +46,6 @@
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-web</artifactId>
 		</dependency>
-
-
 
 		<!-- MONGODB -->
 		<dependency>
@@ -72,13 +72,7 @@
 		</dependency>
 
 
-		<!-- LOMBOK -->
-		<dependency>
-			<groupId>org.projectlombok</groupId>
-			<artifactId>lombok</artifactId>
-			<optional>true</optional>
-		</dependency>
-
+	
 
 		<dependency>
 			<groupId>org.projectlombok</groupId>
@@ -100,6 +94,7 @@
 						<path>
 							<groupId>org.projectlombok</groupId>
 							<artifactId>lombok</artifactId>
+							<version>1.18.30</version>
 						</path>
 					</annotationProcessorPaths>
 				</configuration>

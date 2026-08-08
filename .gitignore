@@ -34,3 +34,12 @@ build/
 
 ### .env ###
 .env
+
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+src/main/resources/.env
+src/main/resources/.env.*
+!src/main/resources/.env.example
