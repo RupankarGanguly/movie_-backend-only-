@@ -10,7 +10,7 @@ import java.util.List;
 import java.util.Optional;
 
 
-@CrossOrigin(origins = {"http://localhost:3000", "https://your-actual-vercel-url.vercel.app"})
+@CrossOrigin(origins = {"http://localhost:3000", "https://movie-recomendation-frontend-liart.vercel.app"})
 @RestController
 @RequestMapping("/api/v1/movies")
 public class MovieController {
